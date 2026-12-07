@@ -1,0 +1,8 @@
+Package: com.doimty.reynardupdateblock
+Name: Reynard Update Block
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Description: Blocks Reynard browser update checks and update notifications.
+Maintainer: doimty
+Author: doimty
+Section: Tweaks
